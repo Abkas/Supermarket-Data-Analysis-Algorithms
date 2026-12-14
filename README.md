@@ -1,3 +1,10 @@
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset=".github/readme/phone-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset=".github/readme/wide-still.svg">
+  <source media="(max-width: 600px)" srcset=".github/readme/phone.svg">
+  <img src=".github/readme/wide.svg" width="100%" alt="Supermarket algorithms: Finding the best sellers with hand-written sorting and searching">
+</picture>
+
 # 🛒 Supermarket Data Analysis Using Algorithms
 
 This project focuses on applying fundamental data structures and algorithms to analyze supermarket transactional data. The aim is to identify customer patterns, high-performing products, and underperforming items, using custom implementations of sorting, searching, and data processing logic.
